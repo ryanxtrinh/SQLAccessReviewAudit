@@ -1,0 +1,2 @@
+# Detect .sql files as generic SQL (SQLite), not PLpgSQL
+*.sql linguist-language=SQL
